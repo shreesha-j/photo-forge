@@ -1,0 +1,28 @@
+{
+ "name": "poster",
+ "about": "Field-notes poster: huge condensed words on a colour block, a mountain cut-out that opens onto a second landscape",
+ "reference": {"link": "https://www.pinterest.com/pin/489203578298583082/", "creator": "philybric (@philybric_design)", "title": "Heading Back West"},
+ "accent": "#fd8a43", "accent_ink": ["#74401f", "#70482b"],
+ "size": [1080, 1350], "fit": "pad",
+ "slots": ["mountain", "landscape"],
+ "words": {"title": "WINTER|UP NORTH", "top": "TRAVEL DIARY", "number": "NO. 0012",
+  "text": "The path went up before the sun did. Below us the valley kept its lamps on, and every turn showed one more ridge than we had counted. We stopped talking somewhere after the last tea stall and let the cold do the rest of the work, one slow bend after another.|Near the top the wind changed and the whole range came out at once, white and very quiet. Nobody reached for a camera at first. We only stood there, warm from the climb, and looked for the way we had come from until the light moved on."},
+ "background": "#dccdb0",
+ "layers": [
+  {"type": "fill", "color": "#dfd0b3", "fleck": 0.03},
+  {"type": "light", "k": 0.22, "corner": 0.13, "band": [985, 150, -0.10], "mid": 0.55, "tall": 0.42},
+  {"type": "fill", "at": [212, 210, 657, 772], "color": "#fd8a43", "fleck": 0.022},
+  {"type": "text", "say": "$date", "font": "inter", "weight": 650, "cap": 8.4, "at": [265, 252], "color": "#74401f"},
+  {"type": "text", "say": "$top", "font": "inter", "weight": 650, "cap": 8.4, "at": [536, 252], "align": "center", "color": "#74401f"},
+  {"type": "fill", "at": [767, 210, 47, 65], "color": "#4b3a2d", "fleck": 0.03},
+  {"type": "icon", "at": [790.5, 252], "r": 13.5, "width": 1.5, "color": "#fd8a43"},
+  {"type": "text", "say": "$title", "font": "block", "cap": 206, "lead": 227, "at": [265, 300], "fit": 548, "most": 0.74, "color": "#e3d5b8", "worn": 0.05},
+  {"type": "para", "say": "$text", "font": "inter", "weight": 560, "cap": 9.3, "lead": 20.8, "at": [265, 771, 549], "color": "#70482b"},
+  {"type": "photo", "shape": "poly", "slot": 1, "summit": true, "aim": [0.36, 0.36], "points": [[452, 818], [398, 860], [337, 914], [270, 938], [223, 975], [121, 1026], [18, 1066], [18, 1150], [800, 1150], [790, 1000], [640, 930]], "tear": [true, true, true, true, true, true, false, false, false, false, false], "rough": 0.6, "wash": ["#b3d0c1", "#fbf0d6", 0.85], "look": {"temp": 0.55, "contrast": 0.10, "black": 0.06, "sat": 0.62, "shadow": [0.055, 0.010, -0.030], "light": [0.045, 0.014, -0.045], "hue": {"blue": [-22, 0.60, 0.04], "cyan": [-8, 0.7, 0.02], "green": [-42, 0.85, 0.03], "yellow": [-14, 1.0, 0.0]}, "roll": 0.88, "soft": 0.5}, "fade": {"line": [[0, 268], [100, 276], [170, 312], [360, 326], [540, 318], [820, 322]], "soft": 15}},
+  {"type": "photo", "shape": "poly", "only": "near", "slot": 0, "summit": true, "aim": [0.275, 0.213], "zoom": 1.72, "points": [[452, 818], [500, 770], [640, 700], [760, 760], [1066, 1050], [1066, 1150], [772, 1150], [709, 1056], [682, 1002], [648, 988], [628, 942], [553, 956], [472, 880]], "tear": [false, false, false, false, false, false, true, true, true, true, true, true, true], "rough": 0.7, "look": {"exposure": 0.02, "contrast": 0.0, "shadows": 0.30, "black": 0.085, "sat": 0.52, "shadow": [0.020, 0.008, -0.010], "light": [0.018, 0.008, -0.022], "roll": 0.86, "soft": 0.35}, "shadow": {"blur": 16, "dx": -6, "dy": 8, "k": 0.30}, "fade": {"line": [[0, 440], [330, 440], [420, 410], [540, 386], [640, 372]], "soft": 20}},
+  {"type": "dust", "n": 60, "area": [90, 1080, 880, 90], "size": 0.9, "color": "#4d3a28"},
+  {"type": "dust", "n": 170, "size": 0.5, "color": "#5b4732", "k": 0.6},
+  {"type": "text", "say": "$number", "font": "inter", "weight": 700, "cap": 16.5, "at": [540, 1226], "align": "center", "color": "#5e4a39"}
+ ],
+ "finish": {"grain": 0.022}
+}

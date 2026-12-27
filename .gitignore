@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+# your own photos and everything made from them: never on GitHub
+my-photos/
+my-edits/
+examples/
+_old/
+# downloaded reference posts (other people's pictures): kept on this Mac only
+references/
+# videos and sounds never go to GitHub
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav

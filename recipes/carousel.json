@@ -1,0 +1,26 @@
+{
+ "name": "carousel",
+ "about": "Four slides that join up when you swipe: overlapping photos, flat colour blocks and a colour chart taken from your own photos",
+ "reference": {"link": "https://www.pinterest.com/pin/817614507334059217/", "creator": "Sixth Studio Co, sold on Creative Market", "title": "Seamless - Carousel Post Templates"},
+ "size": [1080, 1080], "slides": 4, "out": 2160,
+ "slots": ["upright", "upright", "upright", "person", "person", "wide"],
+ "words": {"label": "OUR WINTER", "title": "COLOURS"},
+ "background": "#e6e5e3",
+ "layers": [
+  {"type": "fill", "at": [0, 679, 412, 401], "color": "@0"},
+  {"type": "photo", "slot": 0, "at": [180, 0, 449, 542], "look": "quiet"},
+  {"type": "photo", "slot": 1, "at": [782, 270, 512, 810], "look": "quiet"},
+  {"type": "fill", "at": [1080, 904, 216, 176], "color": "#e6e5e3"},
+  {"type": "fill", "at": [1026, 0, 268, 175], "color": "@1"},
+  {"type": "text", "say": "$label", "font": "bodoni", "cap": 24, "at": [1373, 64], "track": 0.06, "color": "#2a2a2a"},
+  {"type": "fill", "at": [1698, 75, 58, 2.6], "color": "#2a2a2a"},
+  {"type": "photo", "slot": 3, "at": [1825, 0, 542, 652], "look": "quiet"},
+  {"type": "photo", "slot": 2, "at": [1351, 185, 627, 895], "look": "quiet"},
+  {"type": "fill", "at": [2020, 791, 297, 289], "color": "@0"},
+  {"type": "fill", "at": [2522, 462, 487, 292], "color": "#28282a"},
+  {"type": "photo", "slot": 4, "at": [2809, 135, 430, 582], "look": "quiet"},
+  {"type": "photo", "slot": 5, "at": [2430, 679, 490, 295], "look": "quiet"},
+  {"type": "text", "say": "$title", "font": "bodoni", "cap": 62, "at": [3791, 295], "align": "center", "sx": 0.88, "color": "#1d1d1d"},
+  {"type": "swatches", "at": [3396, 527], "n": 8, "size": 82, "step": 101}
+ ]
+}

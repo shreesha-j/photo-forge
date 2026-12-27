@@ -1,0 +1,11 @@
+{
+ "name": "film-frame",
+ "about": "One photo as a 35mm film scan: holes, amber edge print, daylight film colours",
+ "reference": {"link": "https://www.pinterest.com/pin/222294931601396473/", "creator": "Doug Hall (@douglasrhall)", "title": "the North Cascades on 35mm film"},
+ "size": [1052, 1200], "native": true, "each": true,
+ "slots": ["upright"],
+ "words": {"stock": "HOME ROLL 400"},
+ "layers": [
+  {"type": "film", "slot": 0, "look": "daylight film", "number": 30}
+ ]
+}

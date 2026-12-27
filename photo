@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# photo-forge from anywhere, without installing it.
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PYTHONPATH="$DIR:$DIR/../montage-forge${PYTHONPATH:+:$PYTHONPATH}"
+export OMP_NUM_THREADS="${PHOTO_THREADS:-4}"
+PY="${PHOTO_PYTHON:-$DIR/../../../.claude/skills/ditto-real-art/.venv/bin/python}"   # OpenCV, cut-outs and depth live there
+[ -x "$PY" ] || PY=python3
+exec nice -n 10 "$PY" -m photo_forge "$@"

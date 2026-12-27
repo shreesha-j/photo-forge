@@ -1,0 +1,26 @@
+{
+ "name": "torn",
+ "about": "Torn-paper collage: three photos ripped along the edges, a giant word half hidden behind them, flowers, stamp and pen lines",
+ "reference": {"link": "https://www.pinterest.com/pin/8725793024579265/", "creator": "Ksén Design (@aestheticdstudio)", "title": "Pink White Scrapbooking Summer Collage"},
+ "accent": "#ff2f63",
+ "size": [1080, 1080],
+ "slots": ["person", "any", "any"],
+ "words": {"title": "WINTER", "handle": "@YOURNAME", "note": "WINTER $year", "stamp1": "30 30 79", "stamp2": "TRAVEL STAMP"},
+ "background": "#e9e8e6",
+ "layers": [
+  {"type": "crumple", "k": 0.10, "bleed": true},
+  {"type": "text", "say": "$title", "font": "bodoni bold", "cap": 330, "at": [10, 14], "fit": 1052, "color": "#ff2f63", "hold": "top"},
+  {"type": "photo", "shape": "torn", "slot": 1, "points": [[-30, 332], [58, 303], [128, 340], [250, 310], [400, 322], [470, 330], [470, 740], [-30, 740]], "tear": [true, true, true, true, true, false, false, false], "lip": 13, "look": "sunny", "aim": [0.55, 0.45], "shadow": {"blur": 7, "dx": 0, "dy": -2, "k": 0.35}},
+  {"type": "photo", "shape": "torn", "slot": 2, "points": [[-30, 598], [105, 618], [205, 652], [330, 700], [460, 692], [460, 1110], [-30, 1110]], "tear": [true, true, true, true, false, false, false], "lip": 20, "look": "sunny", "aim": [0.45, 0.5], "seed": 4, "shadow": {"blur": 7, "dx": 0, "dy": -2, "k": 0.35}},
+  {"type": "photo", "shape": "torn", "slot": 0, "points": [[500, 152], [640, 134], [850, 158], [1110, 164], [1110, 1110], [392, 1110], [404, 985], [424, 830], [428, 640], [462, 430], [484, 270]], "tear": [true, true, true, false, false, true, true, true, true, true, true], "lip": 12, "look": "sunny", "face": 0.085, "aim": [0.5, 0.36], "seed": 9, "shadow": {"blur": 9, "dx": -3, "dy": -1, "k": 0.42}},
+  {"type": "photo", "shape": "torn", "slot": 0, "points": [[96, 1110], [150, 1046], [300, 1056], [455, 1048], [560, 1078], [745, 1072], [872, 1000], [1000, 992], [1110, 1010], [1110, 1130], [96, 1130]], "tear": [true, true, true, true, true, true, true, true, false, false, false], "lip": 10, "seed": 14, "paper": "#f3b0ae", "shadow": {"blur": 6, "dx": 0, "dy": -2, "k": 0.35}},
+  {"type": "sticker", "file": "flower_a_cut.png", "at": [450, 315], "height": 188, "rot": 8, "shadow": {"blur": 5, "dx": 2, "dy": 4, "k": 0.38}},
+  {"type": "sticker", "file": "flower_b_cut.png", "at": [36, 645], "height": 172, "rot": -12, "shadow": {"blur": 5, "dx": 2, "dy": 4, "k": 0.38}},
+  {"type": "sticker", "file": "flower_a_cut.png", "at": [1044, 1040], "height": 200, "rot": 196, "shadow": {"blur": 5, "dx": -2, "dy": 4, "k": 0.38}},
+  {"type": "scribble", "points": [[840, 322], [868, 316], [898, 268], [914, 266], [914, 304], [938, 324], [972, 272], [990, 266], [1000, 298], [1040, 326], [1062, 284], [1100, 268]], "width": 8.5, "color": "#ff2f63"},
+  {"type": "scribble", "points": [[-12, 930], [14, 914], [58, 910], [60, 938], [44, 966], [66, 976], [120, 946], [156, 934], [172, 962], [202, 986]], "width": 8.5, "color": "#ff2f63"},
+  {"type": "text", "say": "$handle", "font": "helvetica bold", "cap": 21, "at": [1057, 210], "align": "right", "color": "#ffffff"},
+  {"type": "text", "say": "$note", "font": "helvetica bold", "cap": 21, "at": [24, 1006], "color": "#ffffff"},
+  {"type": "stamp", "at": [904, 712, 262, 206], "rot": 3, "lines": ["$stamp1", "$stamp2"], "color": "#ffffff"}
+ ]
+}

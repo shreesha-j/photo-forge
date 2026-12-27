@@ -1,0 +1,25 @@
+{
+ "name": "cover",
+ "about": "Black and white magazine cover: you head to toe in a studio, title behind your head, two small portraits",
+ "reference": {"link": "https://www.pinterest.com/pin/1015561784740021478/", "creator": "uploaded by ThvHc (@gaCOER_18); the picture itself is signed so_so_pia", "title": "Martin edit"},
+ "size": [1080, 1702],
+ "slots": ["whole person", "person", "person"],
+ "words": {"title": "SOLACE", "city": "NO. 01", "name": "YOUR NAME", "the": "the", "line1": "WINTER", "line2": "TRAVEL", "issue": "issue", "small": "I TOOK|THE", "big": "HIGHER|ROAD", "sign": "photo-forge"},
+ "layers": [
+  {"type": "fill", "color": "#d6d6d6", "to": "#8f8f8f", "from": [0.62, 0.30], "reach": 1.05, "bleed": true},
+  {"type": "text", "say": "$title", "font": "didot bold", "cap": 100, "at": [6, 10], "fit": 700, "fat": 0.012, "color": "#050505", "stroke": 3, "stroke_color": "#ffffff", "hold": "top"},
+  {"type": "text", "say": "$city", "font": "didot bold", "cap": 13, "at": [207, 52], "align": "center", "color": "#050505", "stroke": 2.5, "stroke_color": "#ffffff", "if": {"title": "SOLACE"}},
+  {"type": "person", "slot": 0, "at": [606, 90], "height": 1562, "look": "studio mono", "floor": 1.0},
+  {"type": "photo", "slot": 1, "at": [48, 350, 337, 373], "face": 0.2, "aim": [0.5, 0.3], "look": "studio mono", "border": 5, "corner": 6, "border_color": "#050505"},
+  {"type": "photo", "slot": 2, "at": [70, 1245, 247, 327], "face": 0.32, "aim": [0.5, 0.4], "look": "studio mono", "border": 5, "corner": 6, "border_color": "#050505"},
+  {"type": "text", "say": "$the", "font": "script", "cap": 44, "at": [836, 160], "color": "#111111", "rot": -8},
+  {"type": "text", "say": "$line1", "font": "bodoni bold", "cap": 66, "at": [940, 217], "align": "center", "sx": 0.62, "color": "#0a0a0a"},
+  {"type": "text", "say": "$line2", "font": "bodoni bold", "cap": 68, "at": [940, 291], "align": "center", "sx": 0.62, "color": "#0a0a0a"},
+  {"type": "text", "say": "$issue", "font": "script", "cap": 40, "at": [986, 352], "color": "#111111", "rot": -8},
+  {"type": "text", "say": "$small", "font": "bodoni bold", "cap": 35, "lead": 46, "at": [186, 906], "align": "center", "sx": 0.92, "color": "#141414"},
+  {"type": "text", "say": "$big", "font": "bodoni bold", "cap": 62, "lead": 80, "step": 14, "at": [204, 996], "align": "center", "sx": 0.76, "color": "#141414"},
+  {"type": "text", "say": "$name", "font": "futura", "cap": 134, "at": [875, 838], "rot": 90, "fat": 0.012, "within": 790, "color": "#050505"},
+  {"type": "text", "say": "$sign", "font": "script", "cap": 20, "at": [867, 1650], "color": "#1c1c1c"}
+ ],
+ "finish": {"grain": 0.012}
+}
